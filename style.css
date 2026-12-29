@@ -4,6 +4,7 @@
  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
  --body:"DM Sans",Arial,sans-serif;--mono:"IBM Plex Mono",monospace
 }
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;color:var(--cream);background:var(--black);font:400 16px/1.6 var(--body);overflow-x:hidden}
